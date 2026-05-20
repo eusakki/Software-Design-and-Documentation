@@ -1,0 +1,6 @@
+@MessengerApp_HostAddress = http://localhost:5295
+
+GET {{MessengerApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
